@@ -1,0 +1,173 @@
+{
+	"repo": "item"
+}
+
+{
+	"name": "Pen",
+	"price": 5,
+	"stock": 20
+}
+
+{
+	"name": "Book",
+	"price": 10,
+	"stock": 20
+}
+
+{
+	"name": "Bag",
+	"price": 30,
+	"stock": 20
+}
+
+{
+	"name": "Pencil",
+	"price": 3,
+	"stock": 20
+}
+
+{
+	"name": "Shoe",
+	"price": 45,
+	"stock": 20
+}
+
+{
+	"name": "Box",
+	"price": 5,
+	"stock": 20
+}
+
+{
+	"name": "Cap",
+	"price": 25,
+	"stock": 20
+}
+
+{
+	"repo": "inventory"
+}
+
+{
+	"item_id":1,
+	"qty": 5,
+	"type": "T"
+}
+
+{
+	"item_id":2,
+	"qty": 10,
+	"type": "T"
+}
+
+{
+	"item_id":3,
+	"qty": 30,
+	"type": "T"
+}
+
+{
+	"item_id":4,
+	"qty": 3,
+	"type": "T"
+}
+
+{
+	"item_id":5,
+	"qty": 45,
+	"type": "T"
+}
+
+{
+	"item_id":6,
+	"qty": 5,
+	"type": "T"
+}
+
+{
+	"item_id":7,
+	"qty": 25,
+	"type": "T"
+}
+
+{
+	"item_id":4,
+	"qty": 7,
+	"type": "T"
+}
+
+{
+	"item_id":5,
+	"qty": 10,
+	"type": "W"
+}
+
+{
+	"repo": "order"
+}
+
+{
+	"item_id": 1,
+	"qty": 2,
+	"price": 5
+}
+
+{
+	"item_id": 1,
+	"qty": 2,
+	"price": 5
+}
+
+{
+	"item_id": 2,
+	"qty": 3,
+	"price": 10
+}
+
+{
+	"item_id": 5,
+	"qty": 4,
+	"price": 45
+}
+
+{
+	"item_id": 4,
+	"qty": 1,
+	"price": 2
+}
+
+{
+	"item_id": 5,
+	"qty": 2,
+	"price": 45
+}
+
+{
+	"item_id": 6,
+	"qty": 3,
+	"price": 5
+}
+
+{
+	"item_id": 1,
+	"qty": 5,
+	"price": 5
+}
+
+{
+	"item_id": 2,
+	"qty": 4,
+	"price": 10
+}
+
+{
+	"item_id": 3,
+	"qty": 2,
+	"price": 30
+}
+
+{
+	"item_id": 4,
+	"qty": 3,
+	"price": 3
+}
